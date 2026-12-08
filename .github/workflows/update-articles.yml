@@ -12,7 +12,8 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # ubuntu-latest is 26.04, which ruby/setup-ruby does not recognize.
+    runs-on: ubuntu-24.04
     outputs:
       stale: ${{ steps.check.outputs.stale }}
     steps:
