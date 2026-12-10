@@ -7,6 +7,8 @@ categories:
 - Housing
 tags:
 - Emily Gallagher
+spotifylink: 'https://open.spotify.com/episode/0lWVgjRGPBLFstnIdCPa1x?si=0bbcb286b8aa4da0'
+applelink: 'https://podcasts.apple.com/us/podcast/the-dig/id1043245989?i=1000806834624'
 ---
 
 Featuring Emily Gallagher on her legislation to create a social housing authority for New York. The final episode in our four-part series on social housing in the United States.
