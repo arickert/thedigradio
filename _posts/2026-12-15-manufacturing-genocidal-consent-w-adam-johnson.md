@@ -11,6 +11,8 @@ categories:
 - Settler Colonialism
 tags:
 - Adam Johnson
+applelink: 'https://podcasts.apple.com/us/podcast/the-dig/id1043245989?i=1000807722206'
+spotifylink: 'https://open.spotify.com/episode/4nkiR44JbH0HwrPBEyzSfr?si=adebd7ad5d39496d'
 ---
 
 Featuring Adam Johnson on his book *How to Sell a Genocide: The Media’s Complicity in the Destruction of Gaza.*
