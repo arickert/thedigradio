@@ -14,6 +14,8 @@ tags:
 - Marbré Stahly-Butts
 - Fahd Ahmed
 - Conrad Blackburn
+applelink: 'https://podcasts.apple.com/us/podcast/the-dig/id1043245989?i=1000809998804'
+spotifylink: 'https://open.spotify.com/episode/4nkiR44JbH0HwrPBEyzSfr?si=149fd17428a04cae'
 ---
 
 Featuring Marbré Stahly-Butts, Fahd Ahmed, and Conrad Blackburn on how the socialist governance project in the United States should navigate the massive contradictions posed by cops, jails, and the carceral state. Zohran Mamdani’s New York City now provides a crucial test case.
